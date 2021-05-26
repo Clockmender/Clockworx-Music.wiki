@@ -16,10 +16,14 @@ http://www.fourmilab.ch/webtools/midicsv/
 
 ## Sample Images:
 
+PianoRoll:
 ![Sample-1](./wiki-images/cm-2.jpeg)
 
+Object Controlled Sounds:
 ![Sample-1](./wiki-images/cm-1.png)
 
+Sounds Added to VSE Sequencer:
 ![Sample-1](./wiki-images/cm-3.png)
 
+Live! MIDI Animation from MIDI Controller:
 ![Sample-1](./wiki-images/cm-4.jpeg)
