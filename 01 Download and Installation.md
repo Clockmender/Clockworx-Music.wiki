@@ -17,3 +17,13 @@ Install into Blender in the normal way from the Add-ons tab in Preferences.
 ![Install-1](./wiki-images/cm-i-1.png)
 
 Enable the Add-on.
+
+You should see this menu in the 3D Viewport:
+
+![Install-2](./wiki-images/cm-i-2.png)
+
+And this one in the Clockworx Music Editor:
+
+![Install-1](./wiki-images/cm-i-3.png)
+
+All should now be ready to go, but you MUST read the Setup page before doing anything!
