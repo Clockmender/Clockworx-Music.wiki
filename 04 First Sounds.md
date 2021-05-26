@@ -1,6 +1,6 @@
 ### Playing Your First Sounds
 
-![FS-1](./wiki-images/cm-e-1.png)
+![FS-1](./wiki-images/cm-f-1.png)
 
 In the image above you can see two very basic setups in the Node Tree. This first will play a simple Sine Tone. So the first node to consider is the Input Note parameters:
 
