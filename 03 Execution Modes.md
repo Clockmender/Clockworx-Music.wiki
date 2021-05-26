@@ -8,7 +8,7 @@ Clockworx Music Nodes (CMN) Executes in three ways:
 
 In this mode we would use a *"Manual Speaker"*, or *"Play/Write Speaker"*
 
-Both of thee need to have a Sound connected to the Sound Input Socket and once in place the *"Play Sound"* button will be active. Pressing this will play the connected sound.
+Both of these need to have a Sound connected to the Sound Input Socket and once in place, the *"Play Sound"* button will be active. Pressing this will play the connected sound.
 
 2) Frame Change Execution:
 
