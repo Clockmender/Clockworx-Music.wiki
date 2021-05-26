@@ -10,6 +10,8 @@ It is vital that you setup Clockworx Music in your current project, in terms of 
 
 MIDI files must be in .csv format as explained in the README, a suitable converter is referenced, but many are available.
 
+## Sample Images:
+
 ![Sample-1](./wiki-images/cm-2.jpeg)
 
 ![Sample-1](./wiki-images/cm-1.png)
