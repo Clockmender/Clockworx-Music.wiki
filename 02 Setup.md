@@ -10,7 +10,7 @@ You must set the Beats Per Minute for your song, if in doubt, just set this to 6
 
 You should also set the Time Signature, again if in doubt set it to *Time Sig N = 4* and *Time Sig D = 4* this will give you 4 quarter beats per bar.
 
-You should set the Samples setting to the rate you wis to work to in your project. Sounds of different sample rates cannot be mixed, so it is a good idea to have them at a constant rate in the project. Looking at the Meta Data for a sounds file will reveal its Sample Bitrate. If in doubt, use *44100* CMN will do its best to resample files if you don't work to a standard.
+You should set the Samples setting to the rate you wis to work to in your project. Sounds of different sample rates cannot be mixed, so it is a good idea to have them at a constant rate in the project. Looking at the Meta Data for a sounds file will reveal its Sample Bitrate. If in doubt, use *44100*, CMN will do its best to resample files if you don't work to a standard.
 
 You should set the Note Denominator, this is the smallest sub-division of a beat that you intend to use, so for example you can set this to *16*, making your smallest resolution note 1/16th of a Beat. This is more important when animating MIDI files, but should still be set...
 
