@@ -9,3 +9,5 @@ There is an enormous amount of work to do here and the initial development phase
 It is vital that you setup Clockworx Music in your current project, in terms of setting Beats Per Minute, Note lengths, etc. BEFORE you try to add any nodes, or try to produce sounds. This operation sets the Frame Rate and other parameters in you project that are vital to its success, especially if you are animating to MIDI files.
 
 MIDI files must be in .csv format as explained in the README, a suitable converter is referenced, but many are available.
+
+![Sample-1](./wiki-images/cm-1.png)
