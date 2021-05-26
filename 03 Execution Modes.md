@@ -12,7 +12,7 @@ Both of these need to have a Sound connected to the Sound Input Socket and once 
 
 2) Frame Change Execution:
 
-For this you will need an *"Automatic Speaker"* with Sound connected to the Sound Input Socket and the *"Play"* Boolean set to True (Ticked)
+For this you will need an *"Automatic Speaker"* with a Sound connected to the Sound Input Socket and the *"Play"* Boolean set to True (Ticked)
 
 Now you will need to Start the Execute Function:
 
