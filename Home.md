@@ -1,10 +1,10 @@
-### Welcome to the Clockworx-Music Wiki!
+## Welcome to the Clockworx-Music Wiki!
 
 This Wiki will describe the operation and setup of Clockworx-Music.
 
 There is an enormous amount of work to do here and the initial development phase is not yet complete, so please be patient, there is only me working on the project!
 
-## MOST IMPORTANT!
+### MOST IMPORTANT!
 
 It is vital that you setup Clockworx Music in your current project, in terms of setting Beats Per Minute, Note lengths, etc. BEFORE you try to add any nodes, or try to produce sounds. This operation sets the Frame Rate and other parameters in you project that are vital to its success, especially if you are animating to MIDI files.
 
@@ -14,7 +14,7 @@ MIDI nodes require MIDI files in CSV format, not generic MIDI - search the web f
 
 http://www.fourmilab.ch/webtools/midicsv/
 
-## Sample Images:
+### Sample Images:
 
 PianoRoll:
 ![Sample-1](./wiki-images/cm-2.jpeg)
