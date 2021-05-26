@@ -23,3 +23,11 @@ Then set the Start Offset, measured from the start of the file in BEATS (Last ti
 Now you can press the *"Play"* buttons to hear the sounds.
 
 Note! Setting BPM to 60 will mean 1 Beat is 1 second long, 120 BPM makes a Beat 0.5 seconds.
+
+We will progress within this Wiki to using Objects like these:
+
+![FS-1](./wiki-images/cm-f-2.png)
+
+To control all the parameters of this sound file using this node structure here:
+
+![FS-1](./wiki-images/cm-f-3.png)
