@@ -4,7 +4,7 @@
 
 In the image above you can see two very basic setups in the Node Tree. This first will play a simple Sine Tone. So the first node to consider is the Input Note parameters:
 
-1) Note Name - in this case we have used C4, normally Middle C. If this is set then the frequency value is overlooked and CMN will translate this into a frequency. Alternatively you can set the frequency yourself to say 880Hz (prizes for knowing which note this is).
+1) Note Name - in this case we have used E4, normally Middle C is C4. If this is set then the frequency value is overlooked and CMN will translate this into a frequency. Alternatively you can set the frequency yourself to say 880Hz (prizes for knowing which note this is).
 
 2) Volume - pretty obvious, try 1 as an initial input, 0 is silence.
 
