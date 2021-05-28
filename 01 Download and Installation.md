@@ -6,11 +6,21 @@ There are no releases for Clockworx Music as it is still in initial development,
 
 https://github.com/Clockmender/Clockworx-Music
 
+First, you must install PyGame Python Library int your Blender Python area:
+
+1) Navigate in a terminal to your Blender Python *(../Contents/Resources/[Blender Release Number]/python)/bin*.
+
+2) Enter command *./python3.7m -m ensurepip* might be pyton3.7m.exe on Windows...
+
+3) Enter command *./python3.7m -m pip install pygame*.
+
+Then you can download and install the Add-on as below:
+
 1) Clone, Download, or steal the entire repository. DO NOT USE THE ZIP...
 
 2) Navigate to the location where you stored it on your Computer.
 
-3) ZIP up the clockworx-music folder.... read this carefully!
+3) ZIP up the **clockworx-music folder**.... read this carefully!
 
 Install into Blender in the normal way from the Add-ons tab in Preferences.
 
