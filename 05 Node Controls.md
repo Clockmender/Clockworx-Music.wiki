@@ -21,3 +21,5 @@ A Display Info Node has also been added so you can see what value is being sent 
 Note, there are also a series of Input Nodes to feed values into Input Sockets of any nodes, should you prefer this method.
 
 ![OBJECT-2](./wiki-images/cm-o-2.png)
+
+Note, It should be obvious... but you can Keyframe the Transforms of a Control Object should you require changes to take place linked to the Timeline. I have not yet found a way to store keyframed changes on the Nodes themselves, this may happen in the future.
