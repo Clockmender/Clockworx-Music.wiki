@@ -27,3 +27,5 @@ Note, It should be obvious... but you can Keyframe the Transforms of a Control O
 Note, You will also notice a "Bone(s): Filtered" Input Node, you can also use Bones in an Armature to affect the NodeTree, an example below:
 
 ![OBJECT-3](./wiki-images/cm-o-3.png)
+
+Be aware that if the **Bone(s): Filtered** Node outputs more than one bone, the first one in the list will be used.
