@@ -10,7 +10,7 @@ First, you must install PyGame Python Library into your Blender Python area:
 
 1) Navigate in a terminal to your Blender Python bin directory: *(../Contents/Resources/[Blender Release Number]/python)/bin*.
 
-2) Enter command *./python3.7m -m ensurepip* might be pyton3.7m.exe on Windows...
+2) Enter command *./python3.7m -m ensurepip* - might be python3.7m.exe on Windows...
 
 3) Enter command *./python3.7m -m pip install pygame*.
 
