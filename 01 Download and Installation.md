@@ -16,7 +16,7 @@ First, you must install PyGame Python Library into your Blender Python area:
 
 ### Then you can download and install the Add-on as below:
 
-1) Clone, Download, or steal the entire repository. DO NOT USE THE ZIP...
+1) Clone, Download, or Steal the entire repository. DO NOT USE THE ZIP...
 
 2) Navigate to the location where you stored it on your Computer.
 
