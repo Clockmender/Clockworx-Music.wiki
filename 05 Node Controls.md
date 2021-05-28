@@ -23,3 +23,5 @@ Note, there are also a series of Input Nodes to feed values into Input Sockets o
 ![OBJECT-2](./wiki-images/cm-o-2.png)
 
 Note, It should be obvious... but you can Keyframe the Transforms of a Control Object should you require changes to take place linked to the Timeline. I have not yet found a way to store keyframed changes on the Nodes themselves, this may happen in the future.
+
+Note, You will also notice a "Bone(s): Filtered" Input Node, you can also use Bones in an Armature to affect the NodeTree.
