@@ -20,7 +20,7 @@ First, you must install PyGame Python Library into your Blender Python area:
 
 2) Navigate to the location where you stored it on your Computer.
 
-3) ZIP up the **clockworx-music folder**.... read this carefully!
+3) ZIP up the **clockworx-music** folder.... read this carefully!
 
 Install into Blender in the normal way from the Add-ons tab in Preferences.
 
