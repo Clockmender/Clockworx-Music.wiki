@@ -21,3 +21,9 @@ Finally, click the "Set Blend File Parameters" button and note if any of your Bl
 The Frames Per Second is now 16 and the Base is 100. In order to accommodate any practical BPM setting it is necessary to use a Base of 100, so for example the FPS can be 17.65.
 
 Now you may create a new Node Tree and start playing. Might be a good idea to Save the project before doing anything else...
+
+# Setting Clockworx Music Nodes in a Project:
+
+Here is a quick demo of setting the CMN Parameters for your project:
+
+![Install-1](./wiki-images/cm-i-5.gif)

@@ -4,7 +4,7 @@ There is a specific node to play sound files from songs held on your computer, h
 
 ![SF-1](./wiki-images/cm-sf-1.png)
 
-The sound file node requires you to select a song from your computer system, the procedure is as follows:
+The sound file node requires you to select a song from your file system, the procedure is as follows:
 
 1) Add Sound File Node.
 
@@ -22,7 +22,7 @@ Using the **Sound Info (Exec)" Node will give you the songs details as below:"
 
 ![SF-1](./wiki-images/cm-sf-2.gif)
 
-In the example above I have added a **Delay** Node. This requires that you et the delay in beats of course... then set the mix between the Dry sound (no filter applied) and the Wet sound. In this case I set the Dry to 1 and Wet to 0.4, so the "echo" is at a lower volume. There is a specific Echo node in CMN, but this is just a simple way to achieve one echo.
+In the example above I have added a **Delay** Node. This requires that you set the delay in beats of course... then set the mix between the Dry sound (no filter applied) and the Wet sound. In this case I set the Dry to 1 and Wet to 0.4, so the "echo" is at a lower volume. There is a specific Echo node in CMN, but this is just a simple way to achieve one echo.
 
 Here is a quick demo of that procedure:
 
