@@ -1,4 +1,4 @@
-### Speakers.
+## Speakers.
 
 In order to hear any sounds from the system you will need to add a **Speaker** node of some description, these are the choices:
 
@@ -6,17 +6,17 @@ In order to hear any sounds from the system you will need to add a **Speaker** n
 
 In order to activate the Play Audio option you will first need to connect a Sound output from another node.
 
-# Manual Speaker,
+## Manual Speaker,
 
 This node requires a connected sound and it designed to run mainly in "Test" mode, i.e. not when an animation is being run. Simply connect a sound and press the **Play** button.
 
-# Automatic Speaker,
+## Automatic Speaker,
 
 This node requires a connected sound and it designed to run only in one of the two Automatic Execution Modes. So, for example, if you have Frame Change Exec active, the sound will play if you advance the Timeline one frame.
 
 You are required to set, or feed the "Play" Boolean at the bottom with *True*, or the sound will not play.
 
-# Play/Write Speaker,
+## Play/Write Speaker,
 
 This node requires a connected sound and it designed to run mainly in "Test" mode, i.e. not when an animation is being run. You should connect a sound then decide how you want the node to behave. This node will; simply Play the sound, with a Stop option, Record the sound to a sound file in FLAC format at the Sample Rate you have set in CMN Setup parameters, optionally add the sound to the VSE. The procedure is below:
 
@@ -38,7 +38,7 @@ This just writes the sound to the sound file chosen. Or, do this after step 2,
 
 7) Press **Write Audio** Button.
 
-# Object Speaker,
+## Object Speaker,
 
 This node requires a connected sound and it designed to run only in one of the two Automatic Execution Modes. It also requires an Object to trigger playing the sound. The procedure is as follows:
 
