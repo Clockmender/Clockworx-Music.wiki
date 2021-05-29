@@ -1,4 +1,4 @@
-### Playing Your First Sounds
+## Playing Your First Sounds
 
 ![FS-1](./wiki-images/cm-f-1.png)
 

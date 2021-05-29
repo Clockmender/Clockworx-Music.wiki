@@ -1,4 +1,4 @@
-### Oscillators.
+## Oscillators.
 
 Oscillators are used to generate basic sounds, or sound patterns to be fed into filters for further processing.
 

@@ -1,4 +1,4 @@
-### Execution Modes
+## Execution Modes
 
 Clockworx Music Nodes (CMN) Executes in three ways:
 

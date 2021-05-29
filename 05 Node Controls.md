@@ -1,4 +1,4 @@
-### Using Objects to Control Node Inputs.
+## Using Objects to Control Node Inputs.
 
 ![OBJECT-1](./wiki-images/cm-o-1.png)
 
