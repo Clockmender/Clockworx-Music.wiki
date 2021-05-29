@@ -36,6 +36,10 @@ This just writes the sound to the sound file chosen. Or, do this after step 1,
 
 6) Press **Write Audio** Button.
 
+An example of a sound written to a file and added to VSE:
+
+![SPK-1](./wiki-images/cm-s-2.png)
+
 ## Object Speaker,
 
 This node requires a connected sound and it designed to run only in one of the two Automatic Execution Modes. It also requires an Object to trigger playing the sound. The procedure is as follows:
