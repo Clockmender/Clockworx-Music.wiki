@@ -24,7 +24,7 @@ This node requires a connected sound and it designed to run mainly in "Test" mod
 
 2) Press **Write Audio** Button.
 
-This just writes the sound to the sound file chosen. Or, do this after step 2,
+This just writes the sound to the sound file chosen. Or, do this after step 1,
 
 2) Click the **Add to VSE** checkbox to add the file to the VSE.
 
