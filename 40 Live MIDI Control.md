@@ -14,6 +14,10 @@ The first thing to note is that Live! MIDI only runs when the Execution mode is 
 
 ![SF-1](./wiki-images/cm-lm-3.png)
 
-YOu can see that Timed Excution is running and the time interval is set to 0.1 Beats. This means the node tree will execute every 0.1 as BPM is set to 60, making one beat = 1 second.
+You can see that Timed Execution is running and the time interval is set to *0.1 Beats*. This means the node tree will execute every 0.1 seconds as BPM is set to 60, making one beat = 1 second.
 
-*Not finsished yet... :-)*
+In order to access Live! MIDI we must add a **MIDI Relatime Data** node, this interfaces with the MIDI controller to gather the MIDI data, for ease set the *Packets* to 1 for now, I will explain in time what this means...
+
+This Data can then be fed into one of the two MIDI Handlers, either the **MIDI Event Handler**, or the **MIDI Accumulator"** nodes before you pass any data onto any animation node.
+
+*Not finished yet... :-)*
