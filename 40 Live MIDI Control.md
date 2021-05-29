@@ -6,7 +6,7 @@ Here is a little animation:
 
 This model is controlled in real time by my Korg nanoKontrol2, two push buttons move the digger forwards and back and another tow rotate the body. Three sliders are used to operate the bucket, including rotating it. Here is the Node Tree:
 
-![SF-1](./wiki-images/cm-lm-1.png)
+![SF-1](./wiki-images/cm-lm-2.png)
 
 This page will explain how it is done and how to setup CMN to take live midi input.
 
