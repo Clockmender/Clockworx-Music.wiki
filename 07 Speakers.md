@@ -50,7 +50,7 @@ This node requires a connected sound and it designed to run only in one of the t
 
 3) Set the Animation Axis using the pull-down selector, one of the Global Axes.
 
-4) Set the Operation Axis using the pull-down selector, to whether you want the animation to be activated as the object approaches, or deviates from the **Trigger** value.
+4) Set the Operation Axis using the pull-down selector, to whether you want the animation to be activated as the object approaches, or deviates from the *Trigger* value.
 
 5) Set the *Trigger Value*.
 
