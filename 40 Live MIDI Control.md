@@ -20,4 +20,6 @@ In order to access Live! MIDI we must add a **MIDI Relatime Data** node, this in
 
 This Data can then be fed into one of the two MIDI Handlers, either the **MIDI Event Handler**, or the **MIDI Accumulator"** nodes before you pass any data onto any animation node.
 
+We are using an Armature to animate the model, so an **Object Node** is required to access the Armature and a **Filtered Bone** node to access the individual bones to be animated.
+
 *Not finished yet... :-)*
