@@ -18,7 +18,7 @@ You are required to set, or feed the "Play" Boolean at the bottom with *True*, o
 
 ## Play/Write Speaker,
 
-This node requires a connected sound and it designed to run mainly in "Test" mode, i.e. not when an animation is being run. You should connect a sound then decide how you want the node to behave. This node will; simply Play the sound, with a Stop option, Record the sound to a sound file in FLAC format at the Sample Rate you have set in CMN Setup parameters, optionally add the sound to the VSE. The procedure is below:
+This node requires a connected sound and it designed to run mainly in "Test" mode, i.e. not when an animation is being run. You should connect a sound then decide how you want the node to behave. This node will; simply Play the sound, with a Stop option, Record the sound to a sound file in FLAC format at the *Sample Rate* you have set in CMN Setup parameters, optionally add the sound to the VSE. The procedure is below:
 
 1) Use the file selector box to chose where you want the sound recorded and enter a file name in the standard Blender file dialogue and accept it.
 
