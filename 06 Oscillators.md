@@ -18,7 +18,7 @@ This node requires a number of inputs to be set:
 
 5) Note Reverse, whether you want the sound to be played backwards, this makes no difference with a Sine tone by the way, as they are exactly the same either way.
 
-Note! Note data is sent in this form:
+Note! Note data is sent in this form as a Python dictionary:
 
 *{'note_name': 'c3', 'note_freq': 0.0, 'note_vol': 1.0, 'note_dur': 3.0, 'note_rev': False}*
 
