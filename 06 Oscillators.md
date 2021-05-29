@@ -24,25 +24,25 @@ Note! Note data is sent in this form as a Python dictionary:
 
 So you could, if you are feeling brave, enter the data like this into the oscillator's input socket.
 
-### Tone Oscillator.
+## Tone Oscillator.
 
 The **Tone Oscillator** must be fed with note data from one of the two note data nodes.
 
 You should then set the Wave Form, from the pull-down selector. Silence means exactly that, but these can be used to separate other sounds when joining them together to make a larger sound.
 
-### Arpeggio Oscillator.
+## Arpeggio Oscillator.
 
 The **Arpeggio Oscillator** must be fed with note data from one of the two note data nodes.
 
 You should then set the Wave Form, from the pull-down selector. Next set the number of notes required from 3 to 9, the oscillator will then produce a rising and falling arpeggio sequence.
 
-### Chord Oscillator.
+## Chord Oscillator.
 
 The **Chord Oscillator** must be fed with note data from one of the two note data nodes.
 
 You should then set the Wave Form, from the pull-down selector. Next set the number of notes required from 3 to 5, the oscillator will then produce a chord made from a series of notes played simultaneously. For now only major chords are produced. More complex chords can be achieved by making each individual note and feeding them into a mixer node.
 
-### FM Synthesiser.
+## FM Synthesiser.
 
 The **FM Synthesiser** must be fed with note data from one of the two note data nodes. It produces a note modulated by a series of complimentary frequency based notes at set volumes and delay offsets.
 
