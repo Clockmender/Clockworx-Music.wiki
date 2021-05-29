@@ -22,7 +22,7 @@ The Frames Per Second is now 16 and the Base is 100. In order to accommodate any
 
 Now you may create a new Node Tree and start playing. Might be a good idea to Save the project before doing anything else...
 
-# Setting Clockworx Music Nodes in a Project:
+## Setting Clockworx Music Nodes in a Project:
 
 Here is a quick demo of setting the CMN Parameters for your project:
 
