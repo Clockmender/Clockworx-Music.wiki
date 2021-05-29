@@ -31,3 +31,7 @@ We will progress within this Wiki to using Objects like these:
 To control all the parameters of this sound file using this node structure here:
 
 ![FS-1](./wiki-images/cm-f-3.png)
+
+Here's a little gif showing how to make and play a simple sound:
+
+![FS-1](./wiki-images/cm-f-4.gif)
