@@ -8,6 +8,6 @@ This model is controlled in real time by my Korg nanoKontrol2, two push buttons 
 
 ![SF-1](./wiki-images/cm-lm-2.png)
 
-This page will explain how it is done and how to setup CMN to take live midi input.
+This page will explain how it is done and how to setup CMN to take live MIDI input.
 
-*Not finsished yet*
+*Not finsished yet... :-)*
