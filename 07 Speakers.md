@@ -20,23 +20,21 @@ You are required to set, or feed the "Play" Boolean at the bottom with *True*, o
 
 This node requires a connected sound and it designed to run mainly in "Test" mode, i.e. not when an animation is being run. You should connect a sound then decide how you want the node to behave. This node will; simply Play the sound, with a Stop option, Record the sound to a sound file in FLAC format at the Sample Rate you have set in CMN Setup parameters, optionally add the sound to the VSE. The procedure is below:
 
-1) Connect a Sound.
+1) Use the file selector box to chose where you want the sound recorded and enter a file name in the standard Blender file dialogue and accept it.
 
-3) Use the file selector box to chose where you want the sound recorded and enter a file name in the standard Blender file dialogue and accept it.
-
-3) Press **Write Audio** Button.
+2) Press **Write Audio** Button.
 
 This just writes the sound to the sound file chosen. Or, do this after step 2,
 
-3) Click the **Add to VSE** checkbox to add the file to the VSE.
+2) Click the **Add to VSE** checkbox to add the file to the VSE.
 
-4) Enter a Name for the Sound file in the VSE, e.g. "Part of Stairway to Heaven".
+3) Enter a Name for the Sound file in the VSE, e.g. "Part of Stairway to Heaven".
 
-5) Set the **Offset** value, this will be in Beats, so if you want to offset it 1 beat, enter 1, bear in mind that if you have set Note Denominator to 16, it will offset it 16 frames as each frame represents one Note Denominator. If you have set BPM to 60, this makes one frame 1/16th second.
+4) Set the **Offset** value, this will be in Beats, so if you want to offset it 1 beat, enter 1, bear in mind that if you have set Note Denominator to 16, it will offset it 16 frames as each frame represents one Note Denominator. If you have set BPM to 60, this makes one frame 1/16th second.
 
-6) Select the chosen VSE **Channel Number**, e.g. 4 for VSE channel 4.
+5) Select the chosen VSE **Channel Number**, e.g. 4 for VSE channel 4.
 
-7) Press **Write Audio** Button.
+6) Press **Write Audio** Button.
 
 ## Object Speaker,
 
