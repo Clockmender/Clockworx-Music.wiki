@@ -4,7 +4,7 @@ Here is a little animation:
 
 ![LM-1](./wiki-images/cm-lm-1.gif)
 
-This model is controlled in real time by my Korg nanoKontrol2, two push buttons move the digger forwards and back and another tow rotate the body. Three sliders are used to operate the bucket, including rotating it. Here is the Node Tree:
+This model is controlled in real time by my Korg nanoKontrol2, two push buttons move the digger forwards and back and another to rotate the body. Three sliders are used to operate the bucket, including rotating it. Here is the Node Tree:
 
 ![SF-1](./wiki-images/cm-lm-2.png)
 
@@ -22,7 +22,7 @@ This Data can then be fed into one of the two MIDI Handlers, either the **MIDI E
 
 We are using an Armature to animate the model, so an **Object** node is required to access the Armature and a **Filtered Bone** node to access the individual bones to be animated.
 
-The next thing to do then is to add however many **Bone(S) Filtered** nodes you need for the animation and set the *Bone* text box to sufficient characters to single out the bone required. This node returns either a single bone, or a list depending on the search criterion, which works on the principle that the search string is contained in the bone name.
+The next thing to do then is to add however many **Bone(S) Filtered** nodes you need for the animation and set the *Bone* text box to sufficient characters to single out the bone required. This node returns either a single bone, or a list depending on the search criterion, which works on the principle that the search string is contained in the bone name, should you send a list, the system will use the *first* one on that list...
 
 ### MIDI Handlers,
 
@@ -58,6 +58,4 @@ This node is used in conjunction with the **MIDI Accumulator** node. The procedu
 
 3) Set the *Multiplier* Vector to the values that you want any single press of the control button to affect the transform of the object. In the NodeTree you can see the value for X axis for the **Root** bone is 0.02, so each time you press the MIDI control button, the Root bone will move 0.02m along the X axis. The other axes are set to *0*, so the bone will not move in these axes.
 
-4) Set the *Controls* Vector to which control affects which axis of the object, *-1* means no controller set.
-
-5) Connect the MIDI Data and either *Bone*, or *Object* inputs. If you are sending a bone to be animated, check the *Bone* checkbox. You can pass the MIDI data through this node to another one, as is shown in the NodeTree layout. You might need to affect more than one bone, or more than one transform type. Rotation limits on this node are in *Degrees*.
+4) Connect the MIDI Data and either *Bone*, or *Object* inputs. If you are sending a bone to be animated, check the *Bone* checkbox. You can pass the MIDI data through this node to another one, as is shown in the NodeTree layout. You might need to affect more than one bone, or more than one transform type. Rotation limits on this node are in *Degrees*.
