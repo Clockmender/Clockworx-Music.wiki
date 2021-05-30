@@ -56,6 +56,6 @@ This node is used in conjunction with the **MIDI Accumulator** node. The procedu
 
 2) Set *MIDI* to which type of control you are using (Control, or Keyboard key).
 
-3) Set the *Multiplier* Vector to the values that you want any single press of the control button to affect the transform of the object. In the NodeTree you can see the value for X axis for the **Root** bone is 0.02, so each time you press the MIDI control button, the Root bone will move 0.02m along the X axis. The other axes are set to *0*, so the bone will not move in these axes.
+3) Set the *Multiplier* Vector to the values that you want any single press of the control button to affect the transform of the object. In the NodeTree you can see the value for X axis for the **Root** bone is *0.02*, so each time you press the MIDI control button, the Root bone will move 0.02m along the X axis. The other axes are set to *0*, so the bone will not move in these axes.
 
 4) Connect the MIDI Data and either *Bone*, or *Object* inputs. If you are sending a bone to be animated, check the *Bone* checkbox. You can pass the MIDI data through this node to another one, as is shown in the NodeTree layout. You might need to affect more than one bone, or more than one transform type. Rotation limits on this node are in *Degrees*.
