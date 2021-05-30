@@ -4,7 +4,7 @@ Here is a little animation:
 
 ![LM-1](./wiki-images/cm-lm-1.gif)
 
-This model is controlled in real time by my Korg nanoKontrol2, two push buttons move the digger forwards and back and another to rotate the body. Three sliders are used to operate the bucket, including rotating it. Here is the Node Tree:
+This model is controlled in real time by my Korg nanoKontrol2, two push buttons move the digger forwards and back and another two rotate the body. Three sliders are used to operate the bucket, including rotating it. Here is the Node Tree:
 
 ![SF-1](./wiki-images/cm-lm-2.png)
 
