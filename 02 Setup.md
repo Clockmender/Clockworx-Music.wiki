@@ -1,4 +1,5 @@
 ## Setup Clockworx Music Project
+## Render an Animation
 
 Unless you are doing a very simple "Test & Play" project it is vitally important to set the parameters under which Clockworx Music will operate. These parameters determine whether your sounds will play correctly, be in the right place and make any sense at all.
 
@@ -27,3 +28,17 @@ Now you may create a new Node Tree and start playing. Might be a good idea to Sa
 Here is a quick demo of setting the CMN Parameters for your project:
 
 ![Install-1](./wiki-images/cm-i-5.gif)
+
+## Rendering Animations.
+
+There is an issue with getting BLender's Render Engine to work with Handlers, the problem being that the Handlers are activated when you run the animation in the 3D Viewport, but NOT when you render the animation. I do not know why, or how to overcome this issue, so have made a **Render** Node:
+
+![Install-1](./wiki-images/cm-i-6.png)
+
+This node is easy to setup, procedure as below:
+
+1) Set the *Start* and *End* Frame numbers to the range you want to render.
+
+2) Set the *Render Directory* to the Folder where you want the frame images to be stored, uses standard Blender File Chooser.
+
+3) Press *Render Animation* button, each frame will be rendered as a .png file in the directory. These can be loaded *en masse* into VSE to make a video.
