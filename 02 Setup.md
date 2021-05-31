@@ -1,5 +1,4 @@
-## Setup Clockworx Music Project
-## Render an Animation
+## Setup Clockworx Music Project & Render an Animation
 
 Unless you are doing a very simple "Test & Play" project it is vitally important to set the parameters under which Clockworx Music will operate. These parameters determine whether your sounds will play correctly, be in the right place and make any sense at all.
 
