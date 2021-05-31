@@ -2,7 +2,7 @@
 
 CMN can take both sound and MIDI files and bake the data to controls that can be used in animations.
 
-Sound files can be in any format, but MIDI files must be in .csv file format. Previous pages have described where you can get a converter to make .csv files from raw MIDI files. We will deal with sound files first:
+Sound files can be in any format, but MIDI files must be in *.csv* file format. Previous pages have described where you can get a converter to make .csv files from raw MIDI files. We will deal with sound files first:
 
 The following node structure is required in order to bake sound data:
 
@@ -48,4 +48,4 @@ These Controls can be used to drive the animation of objects, using other CMN No
 
 https://vimeo.com/410088275
 
-**Sound Bake Controls** have been used to animate objects and change materials.
+**Sound Bake Controls** have been used to animate objects, including a *Curve* object through the use of *Hook Modifiers* and other CMN nodes change the materials.
