@@ -8,11 +8,23 @@ https://github.com/Clockmender/Clockworx-Music
 
 First, you must install PyGame Python Library into your Blender Python area:
 
-1) Navigate in a terminal to your Blender Python bin directory: *(../Contents/Resources/[Blender Release Number]/python)/bin*.
+At some stage this will be required for Live MIDI & Sound connections.
 
-2) Enter command *./python3.7m -m ensurepip* - might be python3.7m.exe on Windows...
+You should make sure pip is installed by navigating to the blender python/bin directory then:
 
-3) Enter command *./python3.7m -m pip install pygame*.
+*./python3.7m -m ensurepip*
+
+For Blender 2.93:
+
+*./python3.9 -m ensurepip*
+
+Then install the libraries (I think Windows might be python3.7m.exe)
+
+8*./python3.7m -m pip install pygame
+
+For Blender 2.93:
+
+*./python3.9 -m pip install pygame*
 
 ### Then you can download and install the Add-on as below:
 
