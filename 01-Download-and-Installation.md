@@ -20,7 +20,7 @@ For Blender 2.93:
 
 Then install the libraries (I think Windows might be python3.7m.exe)
 
-8*./python3.7m -m pip install pygame
+*./python3.7m -m pip install pygame*
 
 For Blender 2.93:
 
