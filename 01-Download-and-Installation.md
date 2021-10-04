@@ -30,7 +30,7 @@ For Blender 2.93:
 
 To Install Pygame:
 
-Go to the the Blender's Python console, then
+Go to Blender's Python Console, then
 
 import pip (hit enter)
 pip._internal.main(['install', 'pygame']) (hit enter)
