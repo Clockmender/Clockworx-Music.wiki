@@ -26,6 +26,15 @@ For Blender 2.93:
 
 *./python3.9 -m pip install pygame*
 
+* New Info for Blender 2.93 and later:
+
+To Install Pygame:
+
+Go to the the Blender's Python console, then
+
+import pip (hit enter)
+pip._internal.main(['install', 'pygame']) (hit enter)
+
 ### Then you can download and install the Add-on as below:
 
 1) Clone, Download, or Steal the entire repository. DO NOT USE THE ZIP...
