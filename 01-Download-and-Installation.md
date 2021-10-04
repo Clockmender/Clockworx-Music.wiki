@@ -26,7 +26,7 @@ For Blender 2.93:
 
 *./python3.9 -m pip install pygame*
 
-* New Info for Blender 2.93 and later:
+# New Info for Blender 2.93 and later:
 
 To Install Pygame:
 
