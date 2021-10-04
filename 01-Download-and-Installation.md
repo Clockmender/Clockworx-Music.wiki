@@ -32,8 +32,8 @@ To Install Pygame:
 
 Go to Blender's Python Console, then
 
-import pip (hit enter)
-pip._internal.main(['install', 'pygame']) (hit enter)
+* import pip (hit enter)
+* pip._internal.main(['install', 'pygame']) (hit enter)
 
 ### Then you can download and install the Add-on as below:
 
